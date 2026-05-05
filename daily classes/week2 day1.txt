@@ -1,0 +1,11 @@
+_-_ week2 day1 _-_
+
+UUID frontend package
+module vs common JS
+http methods (Request vs Response, Header, Methods, PORT declaration)
+Named vs default exports
+
+Media  query CSS types: Screen, Print and All
+portrait vs landscape orientation
+
+Homework: Visit MDN and search for responsive web design and read the entire article then media query article as well.

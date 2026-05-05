@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-width: 100vh;
+    background-color: gainsboro;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.head{
+    display: flex;
+    background-color: rgb(6, 6, 43);
+    color: white;
+    padding: 10px 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hamburger{
+    display: none;
+}
+
+nav a{
+    margin-right: 15px;
+    text-decoration: none;
+}
+
+main{
+    display: flex;
+}
+
+main .main-content{
+    flex: 3;
+    background-color: #fff;
+    padding: 10px;
+}
+
+main .sidebar{
+    flex: 1;
+    background-color: gray;
+    padding: 15px;
+}
+
+@media screen and (max-width: 576px){
+    .hamburger{
+        display: block;
+    }
+    nav{
+        display: none;
+    }
+    main{
+        flex-direction: column;
+    }
+}
